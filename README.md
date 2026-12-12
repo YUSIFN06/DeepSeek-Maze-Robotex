@@ -41,8 +41,6 @@ Working within these limits taught me to design for the hardware, not against it
 | `main9cm.py`, `main18cm.py` | Variants of the main program (9 cm and 18 cm versions) |
 | `MotorControl.py` | Motor control |
  
-<!-- Check the descriptions above and adjust them if needed. A photo or short video of the robot would make this README much stronger. -->
- 
 ## Author
  
 Yusif Novruzlu, with the Robotex 2025 team
